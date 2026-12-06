@@ -1,6 +1,6 @@
 # Ocean Paper Reader
 
-[Español](#espanol) · [English](#english)
+[Español](#espanol) · [English](#english) · [Fuentes originales](#fuentes-originales) · [Original sources](#original-sources)
 
 **Idiomas / Languages** · Español, English, français, русский, 简体中文, Tiếng Việt, हिंदी y mapudungun (modo asistido / assisted mode). [Preferencias / Language settings](skills/read-marine-papers/references/languages.md).
 
@@ -30,6 +30,16 @@ Skill para explorar, discutir y documentar artículos científicos desde la expe
 | Convertir una discusión en un reporte | «Guarda las preguntas, cómo cambió mi interpretación, la figura decisiva y las referencias que todavía tengo que leer.» |
 
 El perfil es opcional. En un proyecto compartido, usa un perfil breve de trabajo y conserva el CV fuera del repositorio. Las capacidades de archivos, visión, web y shell dependen del agente y del entorno.
+
+<a id="fuentes-originales"></a>
+
+## Fuentes originales
+
+- **S. Keshav (2007).** *How to Read a Paper*. Propone la lectura en tres pasadas y las cinco C de la primera pasada. [Artículo y DOI](https://doi.org/10.1145/1273445.1273458) · [PDF del autor, revisado en 2016](https://svr-sk818-web.cl.cam.ac.uk/keshav/papers/07/paper-reading.pdf).
+- **S. Keshav y Yashar Ganjali (2026).** *How to Read a Paper Using AI*. Adapta las tres pasadas al trabajo con IA e incluye un ejemplo completo en el apéndice. [Manuscrito en PDF](https://svr-sk818-web.cl.cam.ac.uk/keshav/images/Reading_Paper_Using_AI.pdf#page=1).
+- **S. Keshav (2026).** *How to Read a Paper Using AI*. Entrada del autor que presenta el método, un ejemplo y sus límites. [Blog del autor](https://svr-sk818-web.cl.cam.ac.uk/keshav/blog/posts/2026-12-04-how-to-read-a-paper-using-ai.html).
+
+El [documento de método](docs/method.md) vincula las secciones de cada fuente con las decisiones del skill para ciencias del mar.
 
 ## Arquitectura
 
@@ -137,6 +147,16 @@ An agent skill for reading, discussing and documenting marine science papers. It
 | Document a discussion | “Record how my interpretation changed, which figure mattered and which references I still need to read.” |
 
 File access, vision, shell execution and browsing depend on the agent. Keep personal CVs outside shared repositories.
+
+<a id="original-sources"></a>
+
+## Original sources
+
+- **S. Keshav (2007).** *How to Read a Paper*. Introduces the three-pass reading method and the five Cs of the first pass. [Article and DOI](https://doi.org/10.1145/1273445.1273458) · [Author's PDF, revised in 2016](https://svr-sk818-web.cl.cam.ac.uk/keshav/papers/07/paper-reading.pdf).
+- **S. Keshav and Yashar Ganjali (2026).** *How to Read a Paper Using AI*. Adapts the three passes to AI-assisted reading and includes a worked example in the appendix. [Manuscript PDF](https://svr-sk818-web.cl.cam.ac.uk/keshav/images/Reading_Paper_Using_AI.pdf#page=1).
+- **S. Keshav (2026).** *How to Read a Paper Using AI*. The author's post introduces the method, gives an example and discusses its limitations. [Author's blog](https://svr-sk818-web.cl.cam.ac.uk/keshav/blog/posts/2026-12-04-how-to-read-a-paper-using-ai.html).
+
+The [method notes](docs/method.md) map specific sections of these sources to the skill's marine science workflow.
 
 ## How it works
 

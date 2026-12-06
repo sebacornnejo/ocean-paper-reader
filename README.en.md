@@ -1,6 +1,6 @@
 # Read marine science papers
 
-[Español](README.md#espanol) · **English**
+[Español](README.md#espanol) · **English** · [Original sources](#original-sources)
 
 <img src="skills/read-marine-papers/assets/icon.png" width="112" alt="Open notebook with an ocean eddy" />
 
@@ -24,6 +24,16 @@ An agent skill for reading, discussing and documenting marine science papers. It
 | Document a discussion | “Record how my interpretation changed, which figure mattered and which references I still need to read.” |
 
 File access, vision, shell execution and browsing depend on the agent. Keep personal CVs outside shared repositories.
+
+<a id="original-sources"></a>
+
+## Original sources
+
+- **S. Keshav (2007).** *How to Read a Paper*. Introduces the three-pass reading method and the five Cs of the first pass. [Article and DOI](https://doi.org/10.1145/1273445.1273458) · [Author's PDF, revised in 2016](https://svr-sk818-web.cl.cam.ac.uk/keshav/papers/07/paper-reading.pdf).
+- **S. Keshav and Yashar Ganjali (2026).** *How to Read a Paper Using AI*. Adapts the three passes to AI-assisted reading and includes a worked example in the appendix. [Manuscript PDF](https://svr-sk818-web.cl.cam.ac.uk/keshav/images/Reading_Paper_Using_AI.pdf#page=1).
+- **S. Keshav (2026).** *How to Read a Paper Using AI*. The author's post introduces the method, gives an example and discusses its limitations. [Author's blog](https://svr-sk818-web.cl.cam.ac.uk/keshav/blog/posts/2026-12-04-how-to-read-a-paper-using-ai.html).
+
+The [method notes](docs/method.md) map specific sections of these sources to the skill's marine science workflow.
 
 ## How it works
 
