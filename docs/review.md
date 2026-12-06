@@ -17,7 +17,7 @@ python3 -m unittest discover -s tests -v
 
 Las pruebas de Poppler requieren sus tres ejecutables en el PATH. El test de renderizado DOT se omite si Graphviz no está instalado. Los PDF de prueba son sintéticos y se generan en directorios temporales. Además se comprobaron con Mermaid 11.17.2 los dos diagramas generados y los tres diagramas del README.
 
-La revisión conductual se hizo con agentes sobre escenarios sintéticos. Para una evaluación de campo, repetí con un PDF de tu área, uno de otra disciplina, una figura escaneada y un lote con versiones. Registrá el agente y la versión, acceso a archivos y visión, presencia de anclas, costos y cambios de comprensión antes y después. Las rutas de instalación se verificaron con documentación. Quedan pendientes las pruebas interactivas con cada uno de los siete agentes y la revisión editorial de las traducciones. El modo mapudungun requiere colaboración con hablantes para ampliar vocabulario científico.
+La revisión conductual se hizo con agentes sobre escenarios sintéticos. Para una evaluación de campo, repite con un PDF de tu área, uno de otra disciplina, una figura escaneada y un lote con versiones. Registra el agente y la versión, acceso a archivos y visión, presencia de anclas, costos y cambios de comprensión antes y después. Las rutas de instalación se verificaron con documentación. Quedan pendientes las pruebas interactivas con cada uno de los siete agentes y la revisión editorial de las traducciones. El modo mapudungun requiere colaboración con hablantes para ampliar vocabulario científico.
 
 
 ## Auditoría de la versión 0.2.0

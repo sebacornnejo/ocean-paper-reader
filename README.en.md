@@ -87,7 +87,7 @@ If your agent supports direct file reading, you can also ask it to read [SKILL.m
 
 ## Language preferences
 
-Specify the source language, the language for working notes, the language for interpreting your questions and the language for answers independently. Working notes default to the article's language, and Spanish is the default when the conversation does not indicate a language. The optional local detector samples up to two PDF pages and returns an estimate without returning article text. See the [language guide](skills/read-marine-papers/references/languages.md).
+Specify the source language, the language for working notes, the language for interpreting your questions and the language for answers independently. Working notes default to the article's language, and Neutral Latin American Spanish is the default when the conversation does not indicate a language. The optional local detector samples up to two PDF pages and returns an estimate without returning article text. See the [language guide](skills/read-marine-papers/references/languages.md).
 
 There are compact guides in [English](skills/read-marine-papers/references/locales/en.md), [French](skills/read-marine-papers/references/locales/fr.md), [Russian](skills/read-marine-papers/references/locales/ru.md), [Simplified Chinese](skills/read-marine-papers/references/locales/zh-Hans.md), [Vietnamese](skills/read-marine-papers/references/locales/vi.md) and [Hindi](skills/read-marine-papers/references/locales/hi.md). The [assisted Mapudungun mode](skills/read-marine-papers/references/locales/arn.md) accepts reader-provided glossaries and spelling preferences. Scientific terms and translations are still pending speaker review.
 

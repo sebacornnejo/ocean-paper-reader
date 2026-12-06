@@ -12,24 +12,24 @@
 
 **by Anarcomedia** · Versión 0.2.0
 
-Skill para explorar, discutir y documentar artículos científicos desde la experiencia de quien los lee. Sirve para pasar de un PDF en inglés a una explicación en español, estudiar la figura que sostiene un resultado o transformar una carpeta de artículos en fichas Markdown, una bitácora y un grafo con fuentes.
+Skill para explorar, discutir y documentar artículos científicos desde la experiencia de quien los lee. Sirve para pasar de un PDF en inglés a una explicación en español latinoamericano neutro, estudiar la figura que sostiene un resultado o transformar una carpeta de artículos en fichas Markdown, una bitácora y un grafo con fuentes.
 
 ## Empezar
 
-1. Copiá [`skills/read-marine-papers/`](skills/read-marine-papers/) a la carpeta de skills de tu agente. Mantené juntos el archivo principal, sus referencias y sus scripts.
-2. Pedile al agente que use `read-marine-papers` y dale el PDF, un DOI, un enlace o una carpeta. Si necesita conocer mejor tu contexto, te ofrecerá compartir un CV, un resumen académico o unas líneas sobre tu área y tu objetivo. Si ya se lo contaste, puede empezar con eso.
-3. Elegí entre una orientación, una lectura guiada, un análisis en profundidad o un producto escrito. Podés cambiar de ruta durante la conversación.
+1. Copia [`skills/read-marine-papers/`](skills/read-marine-papers/) a la carpeta de skills de tu agente. Mantén juntos el archivo principal, sus referencias y sus scripts.
+2. Pídele al agente que use `read-marine-papers` y dale el PDF, un DOI, un enlace o una carpeta. Si necesita conocer mejor tu contexto, te ofrecerá compartir un CV, un resumen académico o unas líneas sobre tu área y tu objetivo. Si ya compartiste esos datos, puede comenzar con esa información.
+3. Elige entre una orientación, una lectura guiada, un análisis en profundidad o un producto escrito. Puedes cambiar de ruta durante la conversación.
 
 | Quiero… | Ejemplo |
 | --- | --- |
-| Entender un artículo de otra disciplina | «Soy bióloga. Explicame este PDF. ¿Para qué usaron el modelo y qué aporta a mi pregunta sobre larvas?» |
-| Aprender de una figura | «Guiame por el panel 2b. Esperá a que te diga que lo leí y haceme una pregunta por vez.» |
-| Reconstruir un método | «Trabajo con química estuarina. Ayudame a reconstruir cómo calcularon el término de mezcla y contrastalo con el suplemento.» |
-| Convertir una carpeta en notas | «Hacé una ficha Markdown por PDF de esta carpeta. Armá un índice y marcá las distintas versiones.» |
-| Preparar una introducción | «Buscá qué sostiene la relación entre remolinos y nutrientes en la región del artículo. Registrá la búsqueda y armá un grafo con anclas.» |
-| Convertir una discusión en un reporte | «Guardá las preguntas, cómo cambió mi interpretación, la figura decisiva y las referencias que todavía tengo que leer.» |
+| Entender un artículo de otra disciplina | «Soy bióloga. Explícame este PDF. ¿Para qué utilizaron el modelo y qué aporta a mi pregunta sobre larvas?» |
+| Aprender de una figura | «Guíame por el panel 2b. Espera a que te diga que lo leí y hazme una pregunta a la vez.» |
+| Reconstruir un método | «Trabajo con química estuarina. Ayúdame a reconstruir cómo calcularon el término de mezcla y contrástalo con el suplemento.» |
+| Convertir una carpeta en notas | «Haz una ficha Markdown por PDF de esta carpeta. Crea un índice y identifica las distintas versiones.» |
+| Preparar una introducción | «Busca qué sostiene la relación entre remolinos y nutrientes en la región del artículo. Registra la búsqueda y crea un grafo con anclas.» |
+| Convertir una discusión en un reporte | «Guarda las preguntas, cómo cambió mi interpretación, la figura decisiva y las referencias que todavía tengo que leer.» |
 
-El perfil es opcional. En un proyecto compartido, usá un perfil breve de trabajo y conservá el CV fuera del repositorio. Las capacidades de archivos, visión, web y shell dependen del agente y del entorno.
+El perfil es opcional. En un proyecto compartido, usa un perfil breve de trabajo y conserva el CV fuera del repositorio. Las capacidades de archivos, visión, web y shell dependen del agente y del entorno.
 
 ## Arquitectura
 
@@ -79,7 +79,7 @@ Estos grafos ilustran relaciones posibles. En una lectura real, el JSON conserva
 
 ## Agentes compatibles
 
-Rutas documentadas consultadas el 6 de diciembre de 2026. Copiá `read-marine-papers/` **dentro** de la ruta elegida. La documentación acredita el descubrimiento de paquetes. La revisión de esta versión cubre los archivos, herramientas y escenarios, y deja pendiente la ejecución interactiva en los siete agentes.
+Rutas documentadas consultadas el 6 de diciembre de 2026. Copia `read-marine-papers/` **dentro** de la ruta elegida. La documentación acredita el descubrimiento de paquetes. La revisión de esta versión cubre los archivos, herramientas y escenarios, y deja pendiente la ejecución interactiva en los siete agentes.
 
 | Agente | Ruta de proyecto o personal | Invocación |
 | --- | --- | --- |
@@ -91,19 +91,19 @@ Rutas documentadas consultadas el 6 de diciembre de 2026. Copiá `read-marine-pa
 | [OpenClaw](https://docs.openclaw.ai/tools/skills) | `<workspace>/skills/` o `~/.openclaw/skills/` | `/skill read-marine-papers` |
 | [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness/blob/master/docs/subsystems/skills.md) | `.dsh/skills/`, `.agents/skills/` o `~/.dsh/skills/` | `/read-marine-papers` con el componente `tool-skill` del harness en vista previa |
 
-Si un entorno carece de descubrimiento, pedile que lea [SKILL.md](skills/read-marine-papers/SKILL.md) y abra las referencias que necesite. Si carece de visión, el asistente trabaja con el pie y el texto con ese alcance explícito. Para las utilidades locales necesitás Python 3.9 o posterior y, para extraer o renderizar PDF, Poppler (`pdfinfo`, `pdftotext`, `pdftoppm`). La búsqueda complementaria usa la web del agente cuando está disponible. Los scripts funcionan localmente.
+Si un entorno carece de descubrimiento, pídele que lea [SKILL.md](skills/read-marine-papers/SKILL.md) y abra las referencias que necesite. Si carece de visión, el asistente trabaja con el pie y el texto con ese alcance explícito. Para las utilidades locales necesitas Python 3.9 o posterior y, para extraer o renderizar PDF, Poppler (`pdfinfo`, `pdftotext`, `pdftoppm`). La búsqueda complementaria usa la web del agente cuando está disponible. Los scripts funcionan localmente.
 
 ## Idiomas y costo de contexto
 
-El español es la versión canónica. Hay guías completas compactas en [inglés](skills/read-marine-papers/references/locales/en.md), [francés](skills/read-marine-papers/references/locales/fr.md), [ruso](skills/read-marine-papers/references/locales/ru.md), [chino simplificado](skills/read-marine-papers/references/locales/zh-Hans.md), [vietnamita](skills/read-marine-papers/references/locales/vi.md) e [hindi](skills/read-marine-papers/references/locales/hi.md). [Mapudungun](skills/read-marine-papers/references/locales/arn.md) tiene un modo asistido que acepta preferencias de grafemario y glosarios de la comunidad. Su terminología científica queda pendiente de revisión por hablantes. Las demás guías también están pendientes de revisión editorial por hablantes.
+La versión principal usa español latinoamericano neutro. Hay guías completas compactas en [inglés](skills/read-marine-papers/references/locales/en.md), [francés](skills/read-marine-papers/references/locales/fr.md), [ruso](skills/read-marine-papers/references/locales/ru.md), [chino simplificado](skills/read-marine-papers/references/locales/zh-Hans.md), [vietnamita](skills/read-marine-papers/references/locales/vi.md) e [hindi](skills/read-marine-papers/references/locales/hi.md). [Mapudungun](skills/read-marine-papers/references/locales/arn.md) tiene un modo asistido que acepta preferencias de grafemario y glosarios de la comunidad. Su terminología científica queda pendiente de revisión por hablantes. Las demás guías también están pendientes de revisión editorial por hablantes.
 
-Podés elegir por separado la lengua en que se interpretan tus preguntas, la de las notas de trabajo y la de las respuestas. El idioma de las notas sigue por defecto el del artículo, y el español es el idioma base de la interacción. El detector local opcional usa como máximo dos páginas y entrega un código sin copiar el texto a la conversación. [Preferencias y comando](skills/read-marine-papers/references/languages.md). En un lote hace primero una criba compacta y vuelve a páginas o paneles decisivos. Cuando rehace una nota puede reutilizar el inventario y las anclas si coinciden versión y objetivo. La reducción efectiva de tokens depende del agente, la conectividad, la longitud de los documentos y el nivel de detalle.
+Puedes elegir por separado la lengua en que se interpretan tus preguntas, la de las notas de trabajo y la de las respuestas. El idioma de las notas sigue por defecto el del artículo, y el español es el idioma base de la interacción. El detector local opcional usa como máximo dos páginas y entrega un código sin copiar el texto a la conversación. [Preferencias y comando](skills/read-marine-papers/references/languages.md). En un lote hace primero una criba compacta y vuelve a páginas o paneles decisivos. Cuando rehace una nota puede reutilizar el inventario y las anclas si coinciden versión y objetivo. La reducción efectiva de tokens depende del agente, la conectividad, la longitud de los documentos y el nivel de detalle.
 
 ## Verificar y distribuir
 
-Desde la raíz del paquete, ejecutá `python3 -m unittest discover -s tests -v`. Los escenarios y el alcance de la revisión están en [docs/review.md](docs/review.md). Para probar el diálogo, instalá el directorio del skill en el agente que usás y repetí los ejemplos con un PDF propio.
+Desde la raíz del paquete, ejecuta `python3 -m unittest discover -s tests -v`. Los escenarios y el alcance de la revisión están en [docs/review.md](docs/review.md). Para probar el diálogo, instala el directorio del skill en el agente que usas y repite los ejemplos con un PDF propio.
 
-Para instalar desde GitHub, usá este comando.
+Para instalar desde GitHub, usa este comando.
 
 ```bash
 npx skills add sebacornnejo/ocean-paper-reader --skill read-marine-papers
@@ -200,7 +200,7 @@ If your agent supports direct file reading, you can also ask it to read [SKILL.m
 
 ## Language preferences
 
-Specify the source language, the language for working notes, the language for interpreting your questions and the language for answers independently. Working notes default to the article's language, and Spanish is the default when the conversation does not indicate a language. The optional local detector samples up to two PDF pages and returns an estimate without returning article text. See the [language guide](skills/read-marine-papers/references/languages.md).
+Specify the source language, the language for working notes, the language for interpreting your questions and the language for answers independently. Working notes default to the article's language, and Neutral Latin American Spanish is the default when the conversation does not indicate a language. The optional local detector samples up to two PDF pages and returns an estimate without returning article text. See the [language guide](skills/read-marine-papers/references/languages.md).
 
 There are compact guides in [English](skills/read-marine-papers/references/locales/en.md), [French](skills/read-marine-papers/references/locales/fr.md), [Russian](skills/read-marine-papers/references/locales/ru.md), [Simplified Chinese](skills/read-marine-papers/references/locales/zh-Hans.md), [Vietnamese](skills/read-marine-papers/references/locales/vi.md) and [Hindi](skills/read-marine-papers/references/locales/hi.md). The [assisted Mapudungun mode](skills/read-marine-papers/references/locales/arn.md) accepts reader-provided glossaries and spelling preferences. Scientific terms and translations are still pending speaker review.
 
