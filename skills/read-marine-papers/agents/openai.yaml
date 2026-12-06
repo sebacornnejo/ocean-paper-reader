@@ -1,0 +1,6 @@
+interface:
+  display_name: "Leer artículos de ciencias del mar"
+  short_description: "Explora papers marinos con tres pasadas verificables"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.png"
+  default_prompt: "Usa $read-marine-papers para ayudarme a leer un artículo de ciencias del mar."
