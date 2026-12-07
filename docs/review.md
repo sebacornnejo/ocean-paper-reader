@@ -31,3 +31,7 @@ Caso de origen: Alvera-Azcárate y colaboradores, *Best practices in deep learni
 | Una sola preferencia mezclaba idioma del artículo, de las preguntas, de trabajo y de respuesta. | El flujo no distinguía esas decisiones. | Preferencias independientes. Un detector local opcional limita el muestreo y declara si queda indeterminado. En el PDF de prueba estimó inglés usando las páginas 1 y 2, con 3.562 caracteres evaluados. |
 
 La auditoría contrastó el ejemplo original y los nuevos ejemplos de la guía con el PDF. Los ejemplos revisados son casos de regresión para futuras pruebas conversacionales. El comportamiento de los agentes y la calidad de las formulaciones traducidas se comprueban aparte.
+
+## Evaluación de la versión 1.0.0
+
+Cuatro perfiles simulados usaron tres artículos reales para interpretar figuras, evaluar un método y redactar una afirmación para una introducción. Las preguntas, páginas y criterios permiten repetir los [ejercicios de lectura](reading-trials.md). La [medición de contexto](context-benchmark.md) registra por separado el volumen de texto recuperado y las páginas de referencia encontradas. Las pruebas automáticas cubren además la recuperación de pasajes y la conservación de anotaciones al actualizar fichas.

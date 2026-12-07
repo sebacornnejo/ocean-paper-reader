@@ -212,11 +212,12 @@ def page_ranges(selection, page_count):
     return ranges
 
 
-def read_pages(poppler, path, ranges, diagnostics):
+def read_pages(poppler, path, ranges, diagnostics, *, layout=True):
     for first, last in ranges:
         raw, diagnostic = poppler.run(
             "pdftotext",
-            ["-f", first, "-l", last, "-layout", "-enc", "UTF-8", "-eol", "unix", path, "-"],
+            ["-f", first, "-l", last, *(["-layout"] if layout else []),
+             "-enc", "UTF-8", "-eol", "unix", path, "-"],
         )
         if diagnostic and diagnostic not in diagnostics:
             diagnostics.append(diagnostic)

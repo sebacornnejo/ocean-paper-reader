@@ -20,6 +20,8 @@ Para «Solidez de un supuesto o recomendación», muestra la cadena **recomendac
 
 ## Una carpeta de PDF
 
+Con Python disponible, prepara las fichas pendientes y el índice con la [utilidad de fichas](cards.md). Conserva las anotaciones al reanudar. Para español o inglés elige la plantilla correspondiente; en otra lengua adapta sus campos al completar la ficha.
+
 1. Inventaría rutas, identifica duplicados binarios con huella y comprueba versiones por DOI, título, autoría y año. Hojas suplementarias, erratas y preprints requieren identificar su vínculo y versión. Dos archivos distintos pueden corresponder al mismo artículo. Registra los omitidos y el motivo.
 2. Usa título, resumen y metadatos accesibles para criba. Registra una razón breve por artículo vinculada al objetivo y la cobertura por documento. Para una selección, verifica los primeros y revisa una muestra por debajo del umbral y una desviación temática. No atribuyas calidad a una posición o a las citas. Si el encargo es un Markdown por PDF, genera uno por archivo sin excluirlo por puntuación. Para duplicados, genera una remisión. Para fallos, crea una ficha mínima con el estado. Si pide una ficha por artículo, agrupa las versiones bajo una misma identidad y conserva localizadores específicos por versión.
 3. Profundiza solo donde lo pida el objetivo. Extrae rangos o páginas concretas, agrupa trabajo en tandas ajustadas al entorno y conserva huella, archivo, versión, evidencia localizada, pasada y pendientes. Reusa una nota si coinciden la fuente, la versión, la lengua, el objetivo y la profundidad pertinente. Respeta ediciones previas, revisa conflictos y nunca sobrescribas archivos de la persona sin autorización.

@@ -4,7 +4,7 @@
 
 <img src="skills/read-marine-papers/assets/icon.png" width="112" alt="Open notebook with an ocean eddy" />
 
-**by Anarcomedia** · Version 0.2.0
+**by Anarcomedia** · Version 1.0.0
 
 An agent skill for reading, discussing and documenting marine science papers. It adapts to the reader's research question and background. Use it to understand an unfamiliar method, inspect a figure, or turn a folder of articles into Markdown reading cards, a log and a graph linked to sources.
 
@@ -100,6 +100,12 @@ If your agent supports direct file reading, you can also ask it to read [SKILL.m
 Specify the source language, the language for working notes, the language for interpreting your questions and the language for answers independently. Working notes default to the article's language, and Neutral Latin American Spanish is the default when the conversation does not indicate a language. The optional local detector samples up to two PDF pages and returns an estimate without returning article text. See the [language guide](skills/read-marine-papers/references/languages.md).
 
 There are compact guides in [English](skills/read-marine-papers/references/locales/en.md), [French](skills/read-marine-papers/references/locales/fr.md), [Russian](skills/read-marine-papers/references/locales/ru.md), [Simplified Chinese](skills/read-marine-papers/references/locales/zh-Hans.md), [Vietnamese](skills/read-marine-papers/references/locales/vi.md) and [Hindi](skills/read-marine-papers/references/locales/hi.md). The [assisted Mapudungun mode](skills/read-marine-papers/references/locales/arn.md) accepts reader-provided glossaries and spelling preferences. Scientific terms and translations are still pending speaker review.
+
+## Local tools in version 1.0.0
+
+For a focused question, the agent can search for terms from the paper and open the candidate pages. For a folder, it can create an index and pending reading cards before scientific review begins. Both helpers run locally in Python. [Passage search](skills/read-marine-papers/references/passages.md) · [Batch cards](skills/read-marine-papers/references/cards.md).
+
+The evaluation includes simulated readers, real papers, visual inspection and a reproducible context-size benchmark. [Reading trials](docs/reading-trials.md) · [Context benchmark](docs/context-benchmark.md).
 
 ## Verify the package
 
